@@ -35,6 +35,6 @@ Check out an extension of this problem statement and our thesis [here](https://d
 
 This project aims at bringing order and efficiency through the lens of economics and times for vehicle operators in India, through the following ways:
 
-* Utilizing a closed loop (collection control and end use control is maintained by the borrower agent) credit solution to alleviate the liquidity crisis (which in our case would be [OCEN-Open Credit Enablement Network](https://ocen.dev/)) and create incentives for being a great driver and cab operator.
-* And utilizing network connected goods and services relevant to vehicle utilization (which in our case would be via [ONDC-Open Network for Digital Commerce](https://resources.ondc.org/tech-resources) / [Beckn](https://becknprotocol.io/))
+* Utilizing a closed loop (collection control and end use control is maintained by the borrower agent) credit solution to alleviate the liquidity crisis (which in our case would be [OCEN-Open Credit Enablement Network](https://ocen.dev/)) and create incentives for being a great driver and commercial vehicle operator.
+* And utilizing a marketplace of connected goods and services relevant to vehicle utilization (which in our case would be via [ONDC-Open Network for Digital Commerce](https://resources.ondc.org/tech-resources) / [Beckn](https://becknprotocol.io/))
 * Enable fleet management utilities (expense management, driving coach, fuel efficiency tracking, vehicle issue tracking, etc.)
