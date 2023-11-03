@@ -49,8 +49,8 @@ Here's a flow depicting how we complement Cargator's functionality:
 
 ![GTMforsteelbridge](https://github.com/SteelMobility/.github/assets/100122557/c70eeba6-592c-4263-a488-5dfcc1c60ddd)
 
-# What's the long term vision?
+# What's Steel Mobility's vision?
 
-Steel Bridge want's to be break down silos to create a seamless vehicle ownership and utilization experience.
+Steel Bridge wants to break down silos to create a seamless vehicle ownership and utilization experience.
 
 ![bridgering](https://github.com/SteelMobility/.github/assets/100122557/ad985516-c8b8-44d7-be28-0483c19caf85)
