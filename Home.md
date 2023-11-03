@@ -46,4 +46,4 @@ Our solution is designed to solve for unorganized commercial vehicle operators a
 In our pilot phase we are working to plug into channels with vehicle operators such as ride hailing or logistics platforms. We are currently working with one such partner called [Cargator](https://github.com/cargator). 
 
 Here's a flow how we step in to complement Cargator's functionality:
-![GTM_for_Steelbridge](https://drive.google.com/file/d/1mB9P9fyuM23X-HeDK6AVm8xnLOaL7kDJ/view?usp=sharing)
+![GTM_Steelbridge](https://drive.google.com/file/d/13QC-OoGa05o8LWmSAIdqhe0Re_WRnp1B/view?usp=sharing)
