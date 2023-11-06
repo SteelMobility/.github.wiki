@@ -42,7 +42,7 @@ This project aims at bringing order and efficiency through the lens of economics
 There are two ways to consume vehicle services and achieve benefits through our solution.
 
 - **Passive**: Analytics and benchmarking that users can access to course correct the way they consume fuel or working capital. (Ex:  measuring fuel efficiency between fill ups and utilizing driver coaching to improve efficiency)
-- **Dynamic**: Using our stack to build Insurtech capabilities for Telematic insurance, or accessing discounts and rewards for fuel and other vehicle services through our marketplace and more.
+- **Dynamic**: Accessing embedded finance and utilizing discounts / rewards for fuel and other vehicle services through our marketplace, or using our stack to build Insurtech capabilities for Telematic insurance and more.
 
 
 # Who are we building for?
