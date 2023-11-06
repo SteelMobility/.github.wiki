@@ -35,9 +35,15 @@ Check out an extension of this problem statement and our thesis [here](https://d
 
 This project aims at bringing order and efficiency through the lens of economics and times for vehicle operators in India, through the following ways:
 
-* Utilizing a closed loop (collection control and end use control is maintained by the borrower agent) credit solution to alleviate the liquidity crisis (which in our case would be [OCEN-Open Credit Enablement Network](https://ocen.dev/)) and create incentives for being a great driver and commercial vehicle operator.
-* And utilizing a marketplace of connected goods and services relevant to vehicle utilization (which in our case would be via [ONDC-Open Network for Digital Commerce](https://resources.ondc.org/tech-resources) / [Beckn](https://becknprotocol.io/))
-* Enable fleet management utilities (expense management, driving coach, fuel efficiency tracking, vehicle issue tracking, etc.)
+* **Embedded Finance**: Utilizing a closed loop (collection control and end use control is maintained by the borrower agent) credit solution to alleviate the liquidity crisis (which in our case would be [OCEN-Open Credit Enablement Network](https://ocen.dev/)) and create incentives for being a great driver and commercial vehicle operator.
+* **Vehicle Services Marketplace**: And utilizing a marketplace of connected goods and services relevant to vehicle utilization (which in our case would be via [ONDC-Open Network for Digital Commerce](https://resources.ondc.org/tech-resources) / [Beckn](https://becknprotocol.io/))
+* **Fleet / Vehicle Management Utilities**: Enable fleet management utilities (expense management, driving coach, fuel efficiency tracking, vehicle issue tracking, etc.)
+
+There are two ways to consume vehicle services and achieve benefits through our solution.
+
+- **Passive**: Analytics and benchmarking that users can access to course correct the way they consume fuel or working capital. (Ex:  measuring fuel efficiency between fill ups and utilizing driver coaching to improve efficiency)
+- **Dynamic**: Using our stack to build Insurtech capabilities for Telematic insurance, or accessing discounts and rewards for fuel and other vehicle services through our marketplace and more.
+
 
 # Who are we building for?
 
@@ -45,7 +51,7 @@ Our solution is designed to solve for unorganized commercial vehicle operators a
 
 In our pilot phase we are working to plug into channels with vehicle operators such as ride hailing or logistics platforms. We are currently working with one such partner called [Cargator](https://github.com/cargator). 
 
-Here's a flow depicting how we complement Cargator's functionality:
+Here's a flow depicting how Steel Bridge complements Cargator's functionality:
 
 ![GTMforsteelbridge](https://github.com/SteelMobility/.github/assets/100122557/c70eeba6-592c-4263-a488-5dfcc1c60ddd)
 
@@ -56,3 +62,5 @@ Steel Bridge wants to break down silos to create a seamless vehicle ownership an
 Solving for the problem layer as shown below:
 
 ![bridgering](https://github.com/SteelMobility/.github/assets/100122557/e41718ce-f1cd-443b-baad-6a6919441daf)
+
+Reach out to us to [learn more](https://docs.google.com/forms/d/e/1FAIpQLSc-QcZdpxh5xxhnbQlOqeH7v_e0WcoKLKXCGuY2xLn7AyH9iQ/viewform).
