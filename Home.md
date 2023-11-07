@@ -63,4 +63,8 @@ Solving for the problem layer as shown below:
 
 ![bridgering](https://github.com/SteelMobility/.github/assets/100122557/e41718ce-f1cd-443b-baad-6a6919441daf)
 
+`Mobility is a hedge against limited productivity and limited opportunity. `
+
+Steel Mobility purpose is to make sure this principle remains true for every citizen who owns a personal vehicle.
+
 Reach out to us to [learn more](https://docs.google.com/forms/d/e/1FAIpQLSc-QcZdpxh5xxhnbQlOqeH7v_e0WcoKLKXCGuY2xLn7AyH9iQ/viewform).
