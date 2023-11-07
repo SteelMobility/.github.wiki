@@ -31,7 +31,7 @@ Instead of functioning like a central nervous system utilized to enable coordina
 
 Check out an extension of this problem statement and our thesis [here](https://docs.google.com/document/d/1c7osgNBst_uz1EigbFStRONixv3E_jT75SD_N3fmIbM/edit?usp=sharing).
 
-# How Steel Bridge solves this?
+# How do we solve this?
 
 This project aims at bringing order and efficiency through the lens of economics and times for vehicle operators in India, through the following ways:
 
@@ -57,7 +57,7 @@ Here's a flow depicting how Steel Bridge complements Cargator's functionality:
 
 # What's the vision?
 
-Steel Bridge wants to break down silos to create a seamless vehicle ownership and utilization experience. 
+Steel Mobility wants to break down silos to create a seamless vehicle ownership and utilization experience. 
 
 Solving for the problem layer as shown below:
 
