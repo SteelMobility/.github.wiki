@@ -65,6 +65,6 @@ Solving for the problem layer as shown below:
 
 `Mobility is a hedge against limited productivity and limited opportunity. `
 
-Steel Mobility purpose is to make sure this principle remains true for every citizen who owns a personal vehicle.
+Steel Mobility's purpose is to make sure this principle remains true for every citizen who owns a personal vehicle.
 
 Reach out to us to [learn more](https://docs.google.com/forms/d/e/1FAIpQLSc-QcZdpxh5xxhnbQlOqeH7v_e0WcoKLKXCGuY2xLn7AyH9iQ/viewform).
