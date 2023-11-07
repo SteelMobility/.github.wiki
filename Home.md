@@ -35,7 +35,7 @@ Check out an extension of this problem statement and our thesis [here](https://d
 
 This project aims at bringing order and efficiency through the lens of economics and times for vehicle operators in India, through the following ways:
 
-* **Embedded Finance**: Utilizing a closed loop (collection control and end use control is maintained by the borrower agent) credit solution to alleviate the liquidity crisis (which in our case would be [OCEN-Open Credit Enablement Network](https://ocen.dev/)) and create incentives for being a great driver and commercial vehicle operator.
+* **Embedded Finance**: Utilizing a closed loop (collection control and end use control is maintained by the borrower agent) credit solution to alleviate the liquidity crisis (which in our case would be via [OCEN-Open Credit Enablement Network](https://ocen.dev/)) and create incentives for being a great driver and commercial vehicle operator.
 * **Vehicle Services Marketplace**: And utilizing a marketplace of connected goods and services relevant to vehicle utilization (which in our case would be via [ONDC-Open Network for Digital Commerce](https://resources.ondc.org/tech-resources) / [Beckn](https://becknprotocol.io/))
 * **Fleet / Vehicle Management Utilities**: Enable fleet management utilities (expense management, driving coach, fuel efficiency tracking, vehicle issue tracking, etc.)
 
@@ -55,7 +55,7 @@ Here's a flow depicting how our offering, **Steel Bridge** complements Cargator'
 
 ![GTMforsteelbridge](https://github.com/SteelMobility/.github/assets/100122557/c70eeba6-592c-4263-a488-5dfcc1c60ddd)
 
-# What's the vision?
+# What's our vision?
 
 Steel Mobility wants to break down silos to create a seamless vehicle ownership and utilization experience. 
 
