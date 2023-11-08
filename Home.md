@@ -55,6 +55,46 @@ Here's a flow depicting how our offering, **Steel Bridge** complements Cargator'
 
 ![GTMforsteelbridge](https://github.com/SteelMobility/.github/assets/100122557/c70eeba6-592c-4263-a488-5dfcc1c60ddd)
 
+# Our Product - Steel Bridge
+
+Steel Bridge is a consumer-facing offering that consists of three fundamental layers:
+- Embedded Finance Layer
+- Fleet Management Layer
+- Marketplace Layer
+
+We are currently testing the product among prospective users [here](https://steelbridge.framer.ai/).
+
+### Embedded Finance Layer
+
+**What it does?**
+- **Credit Worthiness / Underwriting:** Steel Bridge provides an [OCEN](https://ocen.dev/docs/intro) compliant way to assess creditworthiness for vehicle services, enabling operators to access much-needed credit.
+- **Proxy for Credit Score**: Steel Bridge serves as a reliable proxy for assessing the creditworthiness of operators, giving lenders a new perspective on potential borrowers.
+
+**Who does this benefit?**
+- **Vehicle Operators**: Steel Bridge is a lifeline for operators facing liquidity crises, helping them manage their working capital efficiently and access the funds they need to keep their operations running smoothly.
+- **Lenders**: For financial institutions and lenders, Steel Bridge offers an innovative way to diversify their credit products and expand their market reach. A product that takes advantage of [OCEN](https://ocen.dev/docs/intro) and short term lending across an underserved category of borrowers.
+
+### Fleet Management Layer
+
+**What it does?**
+- **Record Transactions/Expenses**: This layer enables vehicle operators to record all transactions and expenses, providing them with insights into their Total Cost of Ownership (TCO).
+- **Record Fuel Usage and ODO Logs**: Steel Bridge allows operators to track fuel usage and odometer readings, offering invaluable mileage data.
+
+**Who does this benefit?**
+- **Vehicle Operators**: Operators can use the Fleet Management Layer to increase their profits and productivity by optimizing their expenses and fuel efficiency.
+- **Lenders**: Lenders can leverage the data collected to gain a deeper understanding of an operator's cash flow, operator productivity, and overall financial health.
+
+### Marketplace Layer
+
+**What it does?**
+- **Find the Best Services**: The Marketplace Layer empowers vehicle operators to discover the best services at the most competitive prices.
+- **Avail Services at a Discount and Using Credit**: Operators can leverage Steel Bridge to access services at discounted rates and make payments using their credit.
+- **Judge Cost-to-Wallet and Reliability**: Steel Bridge provides valuable information for operators to make informed decisions about cost-effectiveness and service reliability.
+
+**Who does this benefit?**
+- **Vehicle Operators**: The Marketplace Layer is a one-stop solution for operators looking to acquire services at the best rates and optimal time intervals, enhancing their operational efficiency.
+- **Sellers**: Service providers benefit from the platform by improving their distribution channels and increasing conversion rates, ultimately growing their customer base.
+
 # What's our vision?
 
 Steel Mobility wants to break down silos to create a seamless vehicle ownership and utilization experience. 
