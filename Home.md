@@ -67,8 +67,8 @@ We are currently testing the product among prospective users [here](https://stee
 ### Embedded Finance Layer
 
 **What it does?**
-- **Credit Worthiness / Underwriting:** Steel Bridge provides an [OCEN](https://ocen.dev/docs/intro) compliant way to assess creditworthiness for vehicle services, enabling operators to access much-needed credit.
-- **Proxy for Credit Score**: Steel Bridge serves as a reliable proxy for assessing the creditworthiness of operators, giving lenders a new perspective on potential borrowers.
+- **Small Tenure/End use Controlled Credit:** Steel Bridge provides an [OCEN](https://ocen.dev/docs/intro) compliant credit product for unorganized commercial vehicle operators on the platform where they can access fuel and other vehicle services.
+- **Proxy for Credit Score**: Steel Bridge transactions serves as a reliable proxy for assessing the creditworthiness of operators, giving lenders a new perspective on potential borrowers.
 
 **Who does this benefit?**
 - **Vehicle Operators**: Steel Bridge is a lifeline for operators facing liquidity crises, helping them manage their working capital efficiently and access the funds they need to keep their operations running smoothly.
