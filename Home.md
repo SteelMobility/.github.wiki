@@ -101,7 +101,7 @@ We are currently testing the product among prospective users [here](https://stee
 
 Steel Mobility wants to break down silos to create a seamless vehicle ownership and utilization experience. 
 
-Solving for the problem layer as shown below:
+India has 210M 2-wheelers and 70M 4-wheelers on the road who consume nearly +$100B in vehicle expenses that we want to aggregate organize to create solutions for the problem as shown below:
 
 ![bridgering](https://github.com/SteelMobility/.github/assets/100122557/e41718ce-f1cd-443b-baad-6a6919441daf)
 
