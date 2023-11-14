@@ -57,6 +57,8 @@ Here's a flow depicting how our offering, **Steel Bridge** complements Cargator'
 
 # Our Product - Steel Bridge
 
+![Product Cover](https://github.com/SteelMobility/.github/assets/100122557/f9533d4d-8708-4f15-847d-ad42a2d35b61)
+
 Steel Bridge is a consumer-facing offering that consists of three fundamental layers:
 - Embedded Finance Layer
 - Fleet Management Layer
