@@ -68,6 +68,8 @@ We are currently testing the product among prospective users [here](https://stee
 
 ### Embedded Finance Layer
 
+![credit - mockup](https://github.com/SteelMobility/.github/assets/100122557/6f9b87ba-0d89-4ed7-a62a-7b8d2407ab45)
+
 **What it does?**
 - **Small Tenure/End use Controlled Credit:** Steel Bridge provides an [OCEN](https://ocen.dev/docs/intro) compliant credit product for unorganized commercial vehicle operators on the platform where they can access fuel and other vehicle services.
 - **Proxy for Credit Score**: Steel Bridge transactions serves as a reliable proxy for assessing the creditworthiness of operators, giving lenders a new perspective on potential borrowers.
@@ -78,6 +80,8 @@ We are currently testing the product among prospective users [here](https://stee
 
 ### Fleet Management Layer
 
+![Fleet Management Layer - mockup](https://github.com/SteelMobility/.github/assets/100122557/6be678df-6464-471d-8395-5463ab06a615)
+
 **What it does?**
 - **Record Transactions/Expenses**: This layer enables vehicle operators to record all transactions and expenses, providing them with insights into their Total Cost of Ownership (TCO).
 - **Record Fuel Usage and ODO Logs**: Steel Bridge allows operators to track fuel usage and odometer readings, offering invaluable mileage data.
@@ -87,6 +91,8 @@ We are currently testing the product among prospective users [here](https://stee
 - **Lenders**: Lenders can leverage the data collected to gain a deeper understanding of an operator's cash flow, operator productivity, and overall financial health.
 
 ### Marketplace Layer
+
+![Fuel Finder 1](https://github.com/SteelMobility/.github/assets/100122557/c015ba73-d28e-413e-8259-05a10d18220e)
 
 **What it does?**
 - **Find the Best Services**: The Marketplace Layer empowers vehicle operators to discover the best services at the most competitive prices.
