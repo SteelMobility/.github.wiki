@@ -80,7 +80,7 @@ We are currently testing the product among prospective users [here](https://stee
 
 ### Fleet Management Layer
 
-![Fleet Management Layer - mockup](https://github.com/SteelMobility/.github/assets/100122557/6be678df-6464-471d-8395-5463ab06a615)
+![Fleet Management Layer - mockup (2)](https://github.com/user-attachments/assets/372ba5e8-f0a7-494d-87c6-b5dc0bfaf959)
 
 **What it does?**
 - **Record Transactions/Expenses**: This layer enables vehicle operators to record all transactions and expenses, providing them with insights into their Total Cost of Ownership (TCO).
